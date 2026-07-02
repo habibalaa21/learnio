@@ -1,0 +1,51 @@
+@media (max-width:992px){
+
+    .navv .container{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        flex-wrap:wrap;
+    }
+
+    .menu-toggle{
+        display:block;
+        font-size:28px;
+        cursor:pointer;
+        color:#0F766E;
+    }
+
+    .nav-menu{
+        display:none;
+        width:100%;
+        margin-top:15px;
+    }
+
+    .nav-menu.active{
+        display:block;
+    }
+
+    .links ul{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .search{
+        width:100%;
+        margin:20px 0;
+    }
+
+    .search form{
+        width:100%;
+    }
+
+    .action{
+        width:100%;
+        margin-top:15px;
+    }
+
+    .action ul{
+        justify-content:center;
+    }
+}
